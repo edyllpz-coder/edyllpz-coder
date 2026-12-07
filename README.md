@@ -1,7 +1,7 @@
 # Hi, I'm Eduardo López 👋
 
 **Computer Engineering Student @ Universidad CEU Fernando III**  
-Focused on **Cloud Architecture**, **Distributed Systems**, and **Agentic AI Platforms**.
+Focused on **Tech Entrepreneurship**, **Cloud Architecture**, **Distributed Systems**, and **Agentic AI Platforms**.
 
 ---
 
