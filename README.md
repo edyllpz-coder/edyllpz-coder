@@ -21,6 +21,6 @@ Focused on **Cloud Architecture**, **Distributed Systems**, and **Agentic AI Pla
 
 ### 📫 Connect
 - **LinkedIn:** [Eduardo Lopez](https://linkedin.com)
-- **Email:** edyllpz@gmail.com
-- **Mobility:** Munich (Target), Dublin, Amsterdam, Denver CO, New York NY, London
+- **Email:** edyllpz@icloud.com
+- **Mobility:** Sevilla, Madrid, Munich, Zurich, Tokyo, Dublin, Amsterdam, Denver CO, New York NY, London
   
